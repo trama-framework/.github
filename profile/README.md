@@ -29,6 +29,6 @@ Trama is being built. The website tells what it is and how it compares with Fila
 
 | | |
 |---|---|
-| Website | [trama-framework.github.io/website](https://trama-framework.github.io/website/) |
-| Why Trama | [The comparison with Filament](https://trama-framework.github.io/website/why-trama/) |
-| Em português | [trama-framework.github.io/website/pt-br](https://trama-framework.github.io/website/pt-br/) |
+| Website | [trama-framework.github.io](https://trama-framework.github.io/) |
+| Why Trama | [The comparison with Filament](https://trama-framework.github.io/why-trama/) |
+| Em português | [trama-framework.github.io/pt-br](https://trama-framework.github.io/pt-br/) |
